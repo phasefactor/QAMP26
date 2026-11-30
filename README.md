@@ -17,7 +17,7 @@ Their current update status is give as: &#128997; not updated, &#129000; partial
 ### Summer Schools
 |  Year  |  Updated  |  URL  | 
 | :----: | :-------: | :---- |
-| 2026   | &#128997; | https://github.com/qiskit-community/qgss-2026 |
+| 2026   | &#129000; | https://github.com/qiskit-community/qgss-2026 |
 | 2025   | &#128997; | https://github.com/qiskit-community/qgss-2025 |
 | 2024   | &#128997; | https://github.com/qiskit-community/qgss-2024 |
 | 2023   | &#128997; | https://github.com/qiskit-community/qgss-2023 |
