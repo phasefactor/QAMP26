@@ -1,9 +1,19 @@
-qiskit
-qiskit_ibm_runtime
-qiskit_aer
+ffsim
 matplotlib
-pylatexenc
-sympy
-seaborn
+mthree
 networkx
+pylatexenc
+qiskit
+qiskit-addon-opt-mapper
+qiskit-addon-pna
+qiskit-addon-slc
+qiskit-addon-sqd
+qiskit-addon-utils
+qiskit-aer
+qiskit-ibm-runtime
+seaborn
+sympy
+
 -e ./utils
+
+git+https://github.com/qiskit-community/qopt-best-practices.git

@@ -1,15 +1,38 @@
 # Changes
 
-This file tracks the major changes made to the materials in this collection.
+This file tracks the major changes made to the materials found in this collection.
 
 ## General Changes
 
 For all events:
 
- - Notebooks and resource files have had filenames normalized.
+ - Notebooks and resource files have had their filenames normalized.
  - A single `requirements.txt` file has been added; piecemeal `pip install` code in each notebook has been removed.
+ - References to `qc_grader` have been changed to `qamp_grader`.
 
 ## Summer Schools
 
+### QGSS 2026
+
+#### Lab 0
+
+- Only Python code will be addressed in this project; Chapter 3 and references to the Qiskit C API have been removed.
+- Unnecessary imports have been removed.
+
+#### Lab 1
+
+#### Lab 2
+
+#### Lab 3
+
+ - Fixed imports for `NoiseLearnerV3` and `NoiseLearnerV3Options`.
+
+#### Lab 4a
+
+#### Lab 4b
+
+#### Lab 4c
+
+***NOTE:*** `ffsim` requires `pyscf` and `h5py`, which currently are not available for modern Python versions.
 
 ## Challenges
