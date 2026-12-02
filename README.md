@@ -29,7 +29,7 @@ Their current update status is give as: &#128997; not updated, &#129000; partial
 | :----: | :-------: | :---- |
 | 2026   | &#129000; | https://github.com/qiskit-community/qgss-2026 |
 | 2025   | &#129000; | https://github.com/qiskit-community/qgss-2025 |
-| 2024   | &#128997; | https://github.com/qiskit-community/qgss-2024 |
+| 2024   | &#129000; | https://github.com/qiskit-community/qgss-2024 |
 | 2023   | &#128997; | https://github.com/qiskit-community/qgss-2023 |
 | 2022   | &#128997; | https://github.com/Qiskit/platypus/tree/main/notebooks/summer-school/2022 |
 | 2021   | &#128997; | https://github.com/Qiskit/platypus/tree/main/notebooks/summer-school/2021 |
