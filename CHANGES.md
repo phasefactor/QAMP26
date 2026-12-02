@@ -10,7 +10,33 @@ For all events:
  - A single `requirements.txt` file has been added; piecemeal `pip install` code in each notebook has been removed.
  - References to `qc_grader` have been changed to `qamp_grader`.
 
+
+
+
+
 ## Summer Schools
+
+
+
+### QGSS 2024
+
+Made copyright message static markdown in all lab notebooks.
+
+#### Lab 2
+
+ - Imports consolidated at the top of the notebook.
+ - Import of `lmfit` has been removed; import for `cirve_fit` from `scipy.optimize` added and relevant curve fitting cells modified to use `curve_fit`.
+
+#### Lab 3
+
+ - Imports consolidated at the top of the notebook.
+
+#### Lab 4
+
+ - Imports consolidated at the top of the notebook.
+
+
+
 
 ### QGSS 2026
 
