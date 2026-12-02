@@ -9,6 +9,8 @@ The lab notebooks from previous Qiskit Global Summer School and Quantum Challeng
 
 ## Goals
 
+### Target Versions
+
 | Name                       | Version |
 | :------------------------- | ------: |
 | Qiskit                     |  2.6.2  |
@@ -26,7 +28,7 @@ Their current update status is give as: &#128997; not updated, &#129000; partial
 |  Year  |  Updated  |  URL  | 
 | :----: | :-------: | :---- |
 | 2026   | &#129000; | https://github.com/qiskit-community/qgss-2026 |
-| 2025   | &#128997; | https://github.com/qiskit-community/qgss-2025 |
+| 2025   | &#129000; | https://github.com/qiskit-community/qgss-2025 |
 | 2024   | &#128997; | https://github.com/qiskit-community/qgss-2024 |
 | 2023   | &#128997; | https://github.com/qiskit-community/qgss-2023 |
 | 2022   | &#128997; | https://github.com/Qiskit/platypus/tree/main/notebooks/summer-school/2022 |
