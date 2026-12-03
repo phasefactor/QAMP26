@@ -49,7 +49,7 @@ A quick pass to do the following:
 
 - Normalize filename and location of notebooks and resource files.
 - Remove `pip install` and API/CRN cells in each notebook.  These cells are redundant if installation instructions are followed.
-- Check imports to ensure 
+- Check imports to ensure they are all installed by `requirements.txt`.
 - Add stubs for grader functions.  The `qc_grader` module does not work for historical events.
 
 ### Update Pass
