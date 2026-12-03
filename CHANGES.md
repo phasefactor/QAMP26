@@ -9,32 +9,12 @@ For all events:
  - Notebooks and resource files have had their filenames normalized.
  - A single `requirements.txt` file has been added; piecemeal `pip install` code in each notebook has been removed.
  - References to `qc_grader` have been changed to `qamp_grader`.
-
+ - Client side `Estimator` and `Sampler` imports used instead of `EstimatorV2` and `SamplerV2`, per [migration guide](https://quantum.cloud.ibm.com/docs/en/guides/migrate-to-client-side-primitives#update-the-imports).
 
 
 
 
 ## Summer Schools
-
-
-
-### QGSS 2024
-
-Made copyright message static markdown in all lab notebooks.
-
-#### Lab 2
-
- - Imports consolidated at the top of the notebook.
- - Import of `lmfit` has been removed; import for `cirve_fit` from `scipy.optimize` added and relevant curve fitting cells modified to use `curve_fit`.
-
-#### Lab 3
-
- - Imports consolidated at the top of the notebook.
-
-#### Lab 4
-
- - Imports consolidated at the top of the notebook.
-
 
 
 
@@ -59,6 +39,31 @@ Made copyright message static markdown in all lab notebooks.
 
 #### Lab 4c
 
-***NOTE:*** `ffsim` requires `pyscf` and `h5py`, which currently are not available for modern Python versions.
+
+
+### QGSS 2024
+
+Made copyright message static markdown in all lab notebooks.
+
+#### Lab 2
+
+ - Imports consolidated at the top of the notebook.
+ - Import of `lmfit` has been removed; import for `cirve_fit` from `scipy.optimize` added and relevant curve fitting cells modified to use `curve_fit`.
+
+#### Lab 3
+
+ - Imports consolidated at the top of the notebook.
+
+#### Lab 4
+
+ - Imports consolidated at the top of the notebook.
+
+
+
+
+
+
+
+
 
 ## Challenges
