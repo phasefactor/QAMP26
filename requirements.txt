@@ -5,14 +5,14 @@ matplotlib
 mthree
 networkx
 pylatexenc
-qiskit
+qiskit>=2.6.2
 qiskit-addon-opt-mapper
 qiskit-addon-pna
 qiskit-addon-slc
 qiskit-addon-sqd
 qiskit-addon-utils
 qiskit-aer
-qiskit-ibm-runtime
+qiskit-ibm-runtime>=0.52.1
 seaborn
 sympy
 
