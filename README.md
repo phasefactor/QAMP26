@@ -24,32 +24,38 @@ Python 3.14 was selected since prior versions of Python are either end of life o
 
 After importing the notebooks from their original repositories there will be several stages to update them:
 
-|      Event     |  Imported |  Initial  |  Updates  |  Solution |   Grader  |
-| :------------- | :-------: | :-------: | :-------: | :-------: | :-------: |
-| QGSS 2026      | &#129001; | &#129001; |           |           |           |
-| QGSS 2025      | &#129001; | &#129001; |           |           |           |
-| QC 2024        | &#129001; | &#129000; |           |           |           |
-| QGSS 2024      | &#129001; | &#129001; | &#129000; |           |           |
-| QGSS 2023      | &#129001; |           |           |           |           |
-| QC 2023 Spring | &#129001; |           |           |           |           |
-| QC 2022 Fall   | &#129001; |           |           |           |           |
-| QGSS 2022      | &#129001; |           |           |           |           |
-| QC 2022 Spring | &#129001; |           |           |           |           |
-| QC 2021 Fall   | &#129001; |           |           |           |           |
-| QC 2021 Africa | &#129001; |           |           |           |           |
-| QGSS 2021      | &#129001; |           |           |           |           |
-| QGSS 2020      | &#129001; |           |           |           |           |
-| QC 2020        | &#129001; |           |           |           |           |
+|      Event     |   Added   | Normalize |  Imports  |  Updates  |  Solution |   Grader  |
+| :------------- | :-------: | :-------: | :-------: | :-------: | :-------: | :-------: |
+| QGSS 2026      | &#129001; | &#129001; | &#129001; |           |           |           |
+| QGSS 2025      | &#129001; | &#129001; | &#129001; |           |           |           |
+| QC 2024        | &#129001; | &#129001; | &#129000; |           |           |           |
+| QGSS 2024      | &#129001; | &#129001; | &#129001; | &#129000; |           |           |
+| QGSS 2023      | &#129001; |           |           |           |           |           |
+| QC 2023 Spring | &#129001; |           |           |           |           |           |
+| QC 2022 Fall   | &#129001; |           |           |           |           |           |
+| QGSS 2022      | &#129001; |           |           |           |           |           |
+| QC 2022 Spring | &#129001; |           |           |           |           |           |
+| QC 2021 Fall   | &#129001; |           |           |           |           |           |
+| QC 2021 Africa | &#129001; |           |           |           |           |           |
+| QGSS 2021      | &#129001; |           |           |           |           |           |
+| QGSS 2020      | &#129001; |           |           |           |           |           |
+| QC 2020        | &#129001; |           |           |           |           |           |
 
 &#129001; indicates complete, &#129000; indicates partially complete, and &#128997; has been omitted for my sanity.
 
-### Initial Pass
+### Normalization Pass
 
 A quick pass to do the following:
 
 - Normalize filename and location of notebooks and resource files.
 - Remove `pip install` and API/CRN cells in each notebook.  These cells are redundant if installation instructions are followed.
+
+### Imports
+
 - Check imports to ensure they are all installed by `requirements.txt`.
+- Ensure conformance with Qiskit [developer guide](https://github.com/Qiskit/qiskit/blob/main/docs/devguide/deprecation.md#what-is-the-public-interface):
+  > As a rule of thumb, if you are using Qiskit, you should import objects from the highest-level package that exports that object.
+- Sort imports based on PEP 8 and Qiskit’s Ruff configuration, with minor deviation to improve readability.
 - Add stubs for grader functions.  The `qc_grader` module does not work for historical events.
 
 ### Update Pass
