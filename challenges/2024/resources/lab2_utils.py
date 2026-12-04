@@ -1,12 +1,6 @@
 import numpy as np
 from qiskit import transpile, QuantumCircuit
 
-def version_check():
-    import qiskit
-    if qiskit.version.VERSION == '1.0.2':
-        return print("You have the right version! Enjoy the challenge!")
-    else:
-        return print("please install right version by copy/paste and execute - %pip install 'qiskit[visualization]' == 1.0.2'")
 
 def transpile_scoring(circ, layout, backend):
 
