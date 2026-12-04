@@ -28,8 +28,9 @@ After importing the notebooks from their original repositories there will be sev
 | :------------- | :-------: | :-------: | :-------: | :-------: | :-------: | :-------: |
 | QGSS 2026      | &#129001; | &#129001; | &#129001; |           |           |           |
 | QGSS 2025      | &#129001; | &#129001; | &#129001; |           |           |           |
-| QC 2024        | &#129001; | &#129001; | &#129000; |           |           |           |
+| QDC 2024       |           |           |           |           |           |           |
 | QGSS 2024      | &#129001; | &#129001; | &#129001; | &#129000; |           |           |
+| QC 2024        | &#129001; | &#129001; | &#129000; |           |           |           |
 | QGSS 2023      | &#129001; |           |           |           |           |           |
 | QC 2023 Spring | &#129001; |           |           |           |           |           |
 | QC 2022 Fall   | &#129001; |           |           |           |           |           |
@@ -90,6 +91,7 @@ Below are the original source repositories for the materials presented here.
 | 2020   | https://github.com/qiskit-community/intro-to-quantum-computing-and-quantum-hardware/tree/master/labs |
 
 ### Quantum Challenges
+
 |     Year     |  URL  | 
 | :----------- | :---- |
 | 2024         | https://github.com/qiskit-community/ibm-quantum-challenge-2024        |
@@ -99,6 +101,12 @@ Below are the original source repositories for the materials presented here.
 | 2021 Fall    | https://github.com/qiskit-community/ibm-quantum-challenge-fall-2021   |
 | 2021 Africa  | https://github.com/qiskit-community/ibm-quantum-challenge-africa-2021 |
 | 2020         | https://github.com/qiskit-community/IBMQuantumChallenge2020           |
+
+### Quantum Developer Conference
+
+|     Year     |  URL  | 
+| :----------- | :---- |
+| 2024         | https://github.com/qiskit-community/qdc-challenges-2024 |
 
 
 ## License
