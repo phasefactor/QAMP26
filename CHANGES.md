@@ -67,3 +67,14 @@ Made copyright message static markdown in all lab notebooks.
 
 
 ## Challenges
+
+### 2024
+
+#### Lab 1
+
+ - Removed import from SciPy implementation module and added the correct public API import.
+
+#### Lab 4
+
+ - Removed `utils.py` because it appears to be unused in the notebook.
+ - Inlined `np.array()` calls and removed the `.npy` file dependencies. 
