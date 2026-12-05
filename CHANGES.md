@@ -89,6 +89,7 @@ In all notebooks:
 
 #### Day 2A
 
+ - Import for `StochasticSwap` removed since it was removed from the Qiskit API; see [v2.0 release notes](https://quantum.cloud.ibm.com/docs/en/api/qiskit/release-notes/2.0#transpiler-upgrade-notes).
  - Embedded images into notebook to reduce file dependencies.
 
 #### Day 2B
