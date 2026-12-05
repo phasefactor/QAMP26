@@ -68,6 +68,35 @@ Made copyright message static markdown in all lab notebooks.
 
 ## Challenges
 
+
+### 2024 QDC
+
+In all notebooks:
+
+ - Removed event feedback submission code and references to submitting feedback.
+ - Removed references to in-person conference activities.
+ - Removed references to leaderboard for scored exercises.
+
+#### Day 1A
+
+ - Embedded images into notebook to reduce file dependencies.
+ - Converted `functions-overview.svg` to PNG.  Jupyter Lab was not handling the SVG well and all other images are PNG.
+
+#### Day 1B
+
+ - Embedded images into notebook to reduce file dependencies.
+ - `qiskit_addon_sqd.fermion.flip_orbital_occupancies` is no longer needed and has been removed, see [v0.10.0 release notes](https://quantum.cloud.ibm.com/docs/en/api/qiskit-addon-sqd/release-notes#0100).
+
+#### Day 2A
+
+ - Embedded images into notebook to reduce file dependencies.
+
+#### Day 2B
+
+ - Embedded images into notebook to reduce file dependencies.
+
+
+
 ### 2024
 
 #### Lab 1
