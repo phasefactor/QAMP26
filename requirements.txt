@@ -6,12 +6,14 @@ mthree
 networkx
 pylatexenc
 qiskit>=2.6.2
+qiskit-addon-obp>=0.3.0
 qiskit-addon-opt-mapper
 qiskit-addon-pna
 qiskit-addon-slc
 qiskit-addon-sqd
 qiskit-addon-utils
 qiskit-aer
+qiskit-ibm-catalog
 qiskit-ibm-runtime>=0.52.1
 seaborn
 sympy
