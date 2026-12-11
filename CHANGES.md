@@ -10,7 +10,7 @@ For all events:
  - A single `requirements.txt` file has been added; piecemeal `pip install` code in each notebook has been removed.
  - References to `qc_grader` have been changed to `qamp_grader`.
  - Client side `Estimator` and `Sampler` imports used instead of `EstimatorV2` and `SamplerV2`, per [migration guide](https://quantum.cloud.ibm.com/docs/en/guides/migrate-to-client-side-primitives#update-the-imports).
-
+ - Server-side [`NoiseLearner`](https://quantum.cloud.ibm.com/docs/en/api/qiskit-ibm-runtime/noise-learner-noise-learner) changed to client-side [`NoiseLearnerV3`](https://quantum.cloud.ibm.com/docs/en/api/qiskit-ibm-runtime/executor-noise-learner-noise-learner-v3), per [migration guide](https://quantum.cloud.ibm.com/docs/en/guides/migrate-to-noise-learner-v3).
 
 
 
