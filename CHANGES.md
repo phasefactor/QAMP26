@@ -13,9 +13,9 @@ For all events:
  - Updated references to Qiskit Runtime to refer to IBM Quantum Compute client where applicable.
  - Updated dead links to point to current pages when original is available or to similar resources otherwise.
  - Added the following notice to the end of updated notebooks:
-     > Updated as part of the [Modernizing QGSS and Quantum Challenge Notebooks](https://github.com/phasefactor/QAMP26/) project in th 2026 cohort of the [Qiskit Advocate Mentorship Program](https://github.com/qiskit-advocate/qamp-2026) (QAMP).  See [CHANGES.md](https://github.com/phasefactor/QAMP26/blob/main/CHANGES.md) for details of the changes made.
+     > Updated as part of the [Modernizing QGSS and Quantum Challenge Notebooks](https://github.com/phasefactor/QAMP26/) project in the 2026 cohort of the [Qiskit Advocate Mentorship Program](https://github.com/qiskit-advocate/qamp-2026) (QAMP).  See [CHANGES.md](https://github.com/phasefactor/QAMP26/blob/main/CHANGES.md) for details of the changes made.
  - Added the following notice to the end of newly created notebooks:
-     > Created as part of the [Modernizing QGSS and Quantum Challenge Notebooks](https://github.com/phasefactor/QAMP26/) project in th 2026 cohort of the [Qiskit Advocate Mentorship Program](https://github.com/qiskit-advocate/qamp-2026) (QAMP).  See [CHANGES.md](https://github.com/phasefactor/QAMP26/blob/main/CHANGES.md) for details of the changes made.
+     > Created as part of the [Modernizing QGSS and Quantum Challenge Notebooks](https://github.com/phasefactor/QAMP26/) project in the 2026 cohort of the [Qiskit Advocate Mentorship Program](https://github.com/qiskit-advocate/qamp-2026) (QAMP).  See [CHANGES.md](https://github.com/phasefactor/QAMP26/blob/main/CHANGES.md) for details of the changes made.
 
 
 ## QGSS 2026
@@ -90,6 +90,8 @@ Made copyright message static markdown in all lab notebooks.
 ### Lab 3
 
  - Consolidated imports at the top of the notebook.
+ - Replaced deprecated `EfficientSU2` class with `efficient_su2` circuit construction function.
+ - Removed deprecated `EstimatorOptions.optimization_level` option.
 
 ### Lab 4
 
