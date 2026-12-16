@@ -11,6 +11,7 @@ For all events:
  - Changed references to `qc_grader` to `qamp_grader`.
  - Replaced `EstimatorV2` and `SamplerV2` imports with client-side `Estimator` and `Sampler` imports, as described in the [migration guide](https://quantum.cloud.ibm.com/docs/en/guides/migrate-to-client-side-primitives#update-the-imports).
  - Updated references to Qiskit Runtime to refer to IBM Quantum Compute client where applicable.
+ - Updated dead links to point to current pages when original is available or to similar resources otherwise.
 
 
 
@@ -67,24 +68,20 @@ In all notebooks:
  - Removed references to in-person conference activities.
  - Removed references to leaderboard for scored exercises.
 
-### Day 1A
+### Days 1A, 1B, 2A, and 2B
 
  - Embedded images into notebook to reduce file dependencies.
+
+### Day 1A
  - Converted `functions-overview.svg` to PNG.  Jupyter Lab was not handling the SVG well and all other images are PNG.
 
 ### Day 1B
 
- - Embedded images into notebook to reduce file dependencies.
  - `qiskit_addon_sqd.fermion.flip_orbital_occupancies` is no longer needed and has been removed, see [v0.10.0 release notes](https://quantum.cloud.ibm.com/docs/en/api/qiskit-addon-sqd/release-notes#0100).
 
 ### Day 2A
 
  - Import for `StochasticSwap` removed since it was removed from the Qiskit API; see [v2.0 release notes](https://quantum.cloud.ibm.com/docs/en/api/qiskit/release-notes/2.0#transpiler-upgrade-notes).
- - Embedded images into notebook to reduce file dependencies.
-
-### Day 2B
-
- - Embedded images into notebook to reduce file dependencies.
 
 
 
@@ -103,7 +100,18 @@ In all notebooks:
 ### Lab 2
  - Removed references to `CXCancellation` pass since it was replaced by `InverseCancellation`; see [v2.0 release notes](https://quantum.cloud.ibm.com/docs/en/api/qiskit/release-notes/2.0).
 
+### Lab 3
+
+ - Replaced original four notebooks with a notebook describing the current status of each of the beta features.
+
 ### Lab 4
 
  - Removed `utils.py` because it appears to be unused in the notebook.
- - Inlined `np.array()` calls and removed the `.npy` file dependencies. 
+ - Inlined the two `.npy` file dependencies.
+ - Removed references to Qiskit v1.0 and primitives as "new".
+ - Modified explanatory text and backend selection code in *Part 3* to make it easier to run the recommended code.
+
+### Lab Bonus
+
+ - Changed hardcoded backends `ibm_osaka` and `ibm_kyoto` to `FakeOsaka` and `FakeKyoto`, because those backends have been retired.
+ - Modified explanatory text and backend selection code in *Final step* to make it easier to run the recommended code.
