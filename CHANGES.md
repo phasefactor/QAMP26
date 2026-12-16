@@ -12,8 +12,10 @@ For all events:
  - Replaced `EstimatorV2` and `SamplerV2` imports with client-side `Estimator` and `Sampler` imports, as described in the [migration guide](https://quantum.cloud.ibm.com/docs/en/guides/migrate-to-client-side-primitives#update-the-imports).
  - Updated references to Qiskit Runtime to refer to IBM Quantum Compute client where applicable.
  - Updated dead links to point to current pages when original is available or to similar resources otherwise.
-
-
+ - Added the following notice to the end of updated notebooks:
+     > Updated as part of the [Modernizing QGSS and Quantum Challenge Notebooks](https://github.com/phasefactor/QAMP26/) project in th 2026 cohort of the [Qiskit Advocate Mentorship Program](https://github.com/qiskit-advocate/qamp-2026) (QAMP).  See [CHANGES.md](https://github.com/phasefactor/QAMP26/blob/main/CHANGES.md) for details of the changes made.
+ - Added the following notice to the end of newly created notebooks:
+     > Created as part of the [Modernizing QGSS and Quantum Challenge Notebooks](https://github.com/phasefactor/QAMP26/) project in th 2026 cohort of the [Qiskit Advocate Mentorship Program](https://github.com/qiskit-advocate/qamp-2026) (QAMP).  See [CHANGES.md](https://github.com/phasefactor/QAMP26/blob/main/CHANGES.md) for details of the changes made.
 
 
 ## QGSS 2026
@@ -38,23 +40,6 @@ For all events:
 ### Lab 4c
 
 
-
-## QGSS 2024
-
-Made copyright message static markdown in all lab notebooks.
-
-### Lab 2
-
- - Imports consolidated at the top of the notebook.
- - Import of `lmfit` has been removed; import for `cirve_fit` from `scipy.optimize` added and relevant curve fitting cells modified to use `curve_fit`.
-
-### Lab 3
-
- - Imports consolidated at the top of the notebook.
-
-### Lab 4
-
- - Imports consolidated at the top of the notebook.
 
 
 
@@ -82,6 +67,33 @@ In all notebooks:
 ### Day 2A
 
  - Import for `StochasticSwap` removed since it was removed from the Qiskit API; see [v2.0 release notes](https://quantum.cloud.ibm.com/docs/en/api/qiskit/release-notes/2.0#transpiler-upgrade-notes).
+
+
+
+
+## QGSS 2024
+
+Made copyright message static markdown in all lab notebooks.
+
+### Lab 1
+
+ - Replaced deprecated `QFT` class with `QFTGate` appended to an explicitly create `QuantumCircuit`.
+ - Added `Sampler` import and updated `noisy_sim()` to use it instead of the V1 style `backend.run()` syntax.
+
+### Lab 2
+
+ - Consolidated imports at the top of the notebook.
+ - Removed import of `lmfit` and added import for `curve_fit` from `scipy.optimize`.  Modified relevant curve fitting cells to use `curve_fit`.
+
+### Lab 3
+
+ - Consolidated imports at the top of the notebook.
+
+### Lab 4
+
+ - Added event title to notebook.
+ - Consolidated imports at the top of the notebook.
+
 
 
 
