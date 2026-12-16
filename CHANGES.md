@@ -77,8 +77,8 @@ Made copyright message static markdown in all lab notebooks.
 
 ### Lab 1
 
- - Replaced deprecated `QFT` class with `QFTGate` appended to an explicitly create `QuantumCircuit`.
- - Added `Sampler` import and updated `noisy_sim()` to use it instead of the V1 style `backend.run()` syntax.
+ - Replaced deprecated `QFT` class with a function that mimics the behaviour necessary to complete the lab.
+ - Added `Sampler` as an import and updated `noisy_sim()` to use it instead of the V1 style `backend.run()` syntax.
 
 ### Lab 2
 
