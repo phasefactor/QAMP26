@@ -84,6 +84,8 @@ Made copyright message static markdown in all lab notebooks.
 
  - Consolidated imports at the top of the notebook.
  - Removed import of `lmfit` and added import for `curve_fit` from `scipy.optimize`.  Modified relevant curve fitting cells to use `curve_fit`.
+ - Added code to list available backends to exercise 1.
+ - Changed `num_evs_expected += np.prod(estimator_pubs[0].shape)` to `num_evs_expected += np.prod(pub.shape)`.  Both would work, since all the PUBs *should* be the same shape, but this seems more correct.
 
 ### Lab 3
 
