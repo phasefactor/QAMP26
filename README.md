@@ -26,32 +26,9 @@ The target versions for software used in this project are listed below.  The Qis
 | Python                     |  3.14   |
 
 
-
 ## Installation
 
-These instructions assume that `git` and Python version 3.14 are installed and, on Linux or macOS, that `python` is the Python 3.14 executable.  
-
-On Linux or Mac:
-```
-git clone https://github.com/phasefactor/QAMP26.git
-cd QAMP26
-python -m venv .venv
-source .venv/bin/activate
-python -m pip install -r requirements.txt
-jupyter lab
-```
-
-On Windows (PowerShell):
-```
-git clone https://github.com/phasefactor/QAMP26.git
-cd QAMP26
-py -3.14 -m venv .venv
-.\.venv\Scripts\Activate.ps1
-python -m pip install -r requirements.txt
-jupyter lab
-```
-
-
+See [INSTALL.md](INSTALL.md) for installation instructions.
 
 ## Progress
 
