@@ -29,5 +29,5 @@ An IBM Cloud account is required to use the IBM Quantum Platform backends.  In o
 > - Generate your API key (also called an API token) on the [dashboard](https://quantum.cloud.ibm.com/), then copy it to a secure location.
 > - Go to the [Instances](https://quantum.cloud.ibm.com/instances) page and find the instance you want to use. Hover over its CRN and click to copy it.
 
-After obtaining an API token and instance CRN, use the JupyterLab web interface to open [setup.ipynb](setup.ipynb) and run the code there to configure the virtual environment.
+After obtaining an API token and instance CRN, open [setup.ipynb](setup.ipynb) in the JupyterLab web interface to configure the virtual environment.
 
