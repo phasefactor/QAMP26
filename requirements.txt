@@ -18,6 +18,4 @@ qiskit-ibm-runtime>=0.52.1
 seaborn
 sympy
 
--e ./utils
-
 git+https://github.com/qiskit-community/qopt-best-practices.git
