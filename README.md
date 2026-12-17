@@ -1,6 +1,6 @@
 # Modernizing QGSS and Quantum Challenge Notebooks
 
-*This project is part of the [Qiskit Advocate Mentorship Program](https://github.com/qiskit-advocate/qamp-2026) (QAMP) 2026 cohort.*
+*This project is part of the [Qiskit Advocate Mentorship Program](https://github.com/qiskit-advocate/qamp-2026) (QAMP) 2026 cohort, with [faf-zurich](https://github.com/faf-zurich) as mentor.*
 
 The project goal is to update the lab notebooks from previous iterations of Qiskit Global Summer School and Quantum Challenge events to the current Qiskit API.
 
@@ -9,7 +9,15 @@ The lab notebooks from previous Qiskit Global Summer School and Quantum Challeng
 
 ## Goal
 
-The goal of this project is to update the Python notebooks from each of the events to run with under current versions of Python, Qiskit, the relevant Qiskit Ecosystem, and other modules.  The "current" versions as of the start of this project are listed below.
+The goal of this project is to make the notebooks from prior IBM Quantum events suitable for broader use as educational materials.  This will include:
+
+ - Updating the notebooks to run under the targeted versions of Python, Qiskit, and required dependencies.
+ - Ensuring the notebooks run with no errors and as few deprecation warnings as possible.
+ - Removing or adapting time-sensitive and event-specific content while preserving as much of the original material as possible. 
+
+The original authors' content will be maintained as much as possible.  Fixing typos and obvious errors is inside the scope of the project, but the primary focus is on updating code and code-related text to match the target version's API.  Editorial changes to the exposition style and pedagogical approach of the notebooks is *not* part of the project.  Time- or event-specific content that might be confusing if the notebooks are used as materials in a class will be adapted while preserving as much of the original material as possible. 
+
+The target versions for software used in this project are listed below.  The Qiskit and IBM Quantum Compute client target versions were chosen because they were the current versions at the start of the project.  Python 3.14 was selected instead of 3.15 because several dependencies of `ffsim` do not support 3.15 at this time. 
 
 | Name                       | Version |
 | :------------------------- | ------: |
@@ -17,12 +25,44 @@ The goal of this project is to update the Python notebooks from each of the even
 | IBM Quantum Compute client |  0.52.1 |
 | Python                     |  3.14   |
 
-Python 3.14 was selected since prior versions of Python are either end of life or no longer receiving bug fixes.  As of the start date of the project, Python 3.15 is not supported by several dependencies of `ffsim`.
+
 
 
 ## Progress
 
-After importing the notebooks from their original repositories there will be several stages to update them:
+After importing the notebooks from their original repositories there will be several stages to update them.
+
+### Normalization Pass
+
+A quick pass to do the following:
+
+- Normalize filenames and directory structure of notebooks and resource files.
+- Remove `pip install` and API/CRN cells in each notebook.  These cells will be redundant if installation instructions are followed.
+
+### Imports
+
+- Check imports to ensure they are all installed by `requirements.txt`.
+- Ensure conformance with Qiskit [developer guide](https://github.com/Qiskit/qiskit/blob/main/docs/devguide/deprecation.md#what-is-the-public-interface):
+  > As a rule of thumb, if you are using Qiskit, you should import objects from the highest-level package that exports that object.
+- Sort imports based on PEP 8 and Qiskit’s Ruff configuration, with minor deviation to improve readability.
+- Add stubs for grader functions.  The `qc_grader` module does not work for historical events.
+
+### Update Pass
+
+ - Update outdated code or exposition describing outdated code to reflect the current Qiskit API.
+ - Limited edits to avoid installing unnecessary modules, e.g. two cells were modified in QGSS 2024 Lab 2 to use `curve_fit` from the existing SciPy module to avoid installing the `lmfit` module.
+ - Remove or adapt references to event leaderboards, "newly" released features that are now several years old, and similar content.
+
+### Solutions
+
+ - Solve all updated notebooks.  This will validate that the new code actually works.
+     - Solved notebooks and `JSONEncoder` exports for their job results will be included in the repository.
+
+### Grader
+
+ - Re-implement the interactive `qc_grader` grader functions.
+
+
 
 |      Event     |   Added   | Normalize |  Imports  |  Updates  |  Solution |   Grader  |
 | :------------- | :-------: | :-------: | :-------: | :-------: | :-------: | :-------: |
@@ -44,34 +84,8 @@ After importing the notebooks from their original repositories there will be sev
 
 &#129001; indicates complete, &#129000; indicates partially complete, and &#128997; has been omitted for my sanity.
 
-### Normalization Pass
 
-A quick pass to do the following:
 
-- Normalize filename and location of notebooks and resource files.
-- Remove `pip install` and API/CRN cells in each notebook.  These cells are redundant if installation instructions are followed.
-
-### Imports
-
-- Check imports to ensure they are all installed by `requirements.txt`.
-- Ensure conformance with Qiskit [developer guide](https://github.com/Qiskit/qiskit/blob/main/docs/devguide/deprecation.md#what-is-the-public-interface):
-  > As a rule of thumb, if you are using Qiskit, you should import objects from the highest-level package that exports that object.
-- Sort imports based on PEP 8 and Qiskit’s Ruff configuration, with minor deviation to improve readability.
-- Add stubs for grader functions.  The `qc_grader` module does not work for historical events.
-
-### Update Pass
-
-Primarily this pass will update any outdated code to use the current Qiskit API.  Exposition in the notebooks be changed in order to reflect API changes, but will generally be left as is.
-
-Limited edits will be made to avoid installing unnecessary modules, e.g. modifying two cells in QGSS 2024 Lab 2 to use `curve_fit` from SciPy to avoid installing `lmfit`.
-
-### Solution
-
-This pass will validate that all code actually works by solving all exercises and running all jobs.  Solved notebooks and `JSONEncoder` exports of the job results will be included in the repository.
-
-### Grader
-
-The final planned stage will be to implement grader functions to replicate the functionality originally provided by `qc_grader`.
 
 
 ## Sources
