@@ -75,7 +75,7 @@ A quick pass to do the following:
 ### Update Pass
 
  - Update outdated code or exposition describing outdated code to reflect the current Qiskit API.
- - Limited edits to avoid installing unnecessary modules, e.g. two cells were modified in QGSS 2024 Lab 2 to use `curve_fit` from the existing SciPy module to avoid installing the `lmfit` module.
+ - Limited edits to avoid unnecessary dependencies, e.g. two cells in QGSS 2024 Lab 2 were modified to use `scipy.optimize.curve_fit` instead of installing `lmfit`, since SciPy is already a dependency.
  - Remove or adapt references to event leaderboards, "newly" released features that are now several years old, and similar content.
 
 ### Solutions
