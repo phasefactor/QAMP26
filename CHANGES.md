@@ -18,7 +18,7 @@ For all events:
      > Created as part of the [Modernizing QGSS and Quantum Challenge Notebooks](https://github.com/phasefactor/QAMP26/) project in the 2026 cohort of the [Qiskit Advocate Mentorship Program](https://github.com/qiskit-advocate/qamp-2026) (QAMP).  See [CHANGES.md](https://github.com/phasefactor/QAMP26/blob/main/CHANGES.md) for details of the changes made.
 
 
-## QGSS 2026
+## Qiskit Global Summer School (QGSS) 2026
 
 ### Lab 0
 
@@ -41,11 +41,33 @@ For all events:
 
 
 
+## QGSS 2025
+
+### Lab 0
+
+ - Updated code in *Step 3: Execute*.
+     - Sampler code added measurements to the circuit that was being re-used by the Estimator code.  Sampler code updated to explicitly copy the circuit before adding measurements.
+     - Added a transpilation step to the Estimator code, to match the step is the Sampler code.  This is unnecessary with `AerSimulator`, but demonstrates the more general pattern students should be learning.
+
+### Lab 1
+
+ - Removed unused imports.
+ - Clarified comment regarding `AerSimulator(method='statevector')` shots and result contents.
+ - Updated content in the dynamic circuits section.
+ - Removed instructions for enabling experimental dynamic circuit features on real backends.
+
+### Lab 2
+
+ - Added import for `FakeBrisbane` and changed Exercise 1 to use fake provider because `ibm_brisbanse` was retired on 3 November 2025.
+ - Removed references to retired Open plan backends: `ibm_brisbane`, `ibm_sherbrooke`, and `ibm_torino`.
+ - Updated `accumulated_errors()` variable `qubit_layout` to function dynamically and not depend on the global variable `n` being properly set.  The bonus section does **not** properly set `n`.
+ - Updated several places to prevent potential throwing `KeyError` from assuming dictionary keys exist.
 
 
 
 
-## 2024 QDC
+
+## Quantum Developer Conference 2024
 
 In all notebooks:
 
