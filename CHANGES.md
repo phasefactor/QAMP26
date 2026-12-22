@@ -33,6 +33,10 @@ For all events:
  
 ### Lab 2
 
+ - Changed `FakeNighthawk` to `FakeMiami` and `FakeTorino` to `FakeFez` throughout the notebook.
+ - Changed `backend_fez` to `backend` in Exercise 1 and removed the backend selection line from the next code cell.
+ - Removed mention of `dynamic_reprate_enabled` as a check for dynamic circuit availability.  The is the feature flag for dynamic repetition delays.
+
 ### Lab 3
 
  - Fixed imports for `NoiseLearnerV3` and `NoiseLearnerV3Options`.
