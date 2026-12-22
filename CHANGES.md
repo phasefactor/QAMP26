@@ -58,10 +58,17 @@ For all events:
 
 ### Lab 2
 
- - Added import for `FakeBrisbane` and changed Exercise 1 to use fake provider because `ibm_brisbanse` was retired on 3 November 2025.
- - Removed references to retired Open plan backends: `ibm_brisbane`, `ibm_sherbrooke`, and `ibm_torino`.
+ - Removed references to retired backends (`ibm_brisbane`, `ibm_sherbrooke`, and `ibm_torino`), added imports for fake backends, and updated code to use fake backends.
  - Updated `accumulated_errors()` variable `qubit_layout` to function dynamically and not depend on the global variable `n` being properly set.  The bonus section does **not** properly set `n`.
  - Updated several places to prevent potential throwing `KeyError` from assuming dictionary keys exist.
+
+### Lab 3
+
+ - Removed references to retired backends (`ibm_brisbane`, `ibm_sherbrooke`, and `ibm_torino`), added imports for fake backends, and updated code to use fake backends.
+ - Added several extra cells to the beginning of the bonus sections. Original notebook assumed the retired `ibm_torino` backend, but changing this to use a modern backend may require changes to the circuit layout.
+
+
+
 
 
 
