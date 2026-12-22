@@ -22,12 +22,15 @@ For all events:
 
 ### Lab 0
 
-- Only Python code will be addressed in this project; Chapter 3 and references to the Qiskit C API have been removed.
-- Unnecessary imports have been removed.
-- Simplified the *Run on Real Quantum Hardware* sections's optional noisy simulator code and comments. 
+ - Only Python code will be addressed in this project; Chapter 3 and references to the Qiskit C API have been removed.
+ - Unnecessary imports have been removed.
+ - Simplified the *Run on Real Quantum Hardware* section's optional noisy simulator code and comments. 
 
 ### Lab 1
 
+ - Consolidated imports at the top of the notebook.
+ - Simplified the *Running on a Noisy Simulator* section's optional real backend code and comments. 
+ 
 ### Lab 2
 
 ### Lab 3
