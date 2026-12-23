@@ -40,10 +40,19 @@ For all events:
 ### Lab 3
 
  - Fixed imports for `NoiseLearnerV3` and `NoiseLearnerV3Options`.
+ - Removed `shots_per_randomization` from TREX description.  See [*Incompatible changes in the new Estimator*](https://quantum.cloud.ibm.com/docs/en/guides/migrate-to-client-side-primitives#incompatible-changes-in-the-new-estimator).
+ - Updates for PEA and PEC now requiring noise models to be learned explicitly and passed to `Estimator`.  See [*Perform explicit noise learning for PEA and PEC*](https://quantum.cloud.ibm.com/docs/en/guides/migrate-to-client-side-primitives?utm_source=chatgpt.com#perform-explicit-noise-learning-for-pea-and-pec).
+ - Updated uses of `executor_expectation_values` to correctly use the second value of the tuple as variance instead of standard deviation.  See the [function's documentation](https://qiskit.github.io/qiskit-addon-utils/apidocs/qiskit_addon_utils.exp_vals.html).
 
 ### Lab 4a
 
 ### Lab 4b
+
+ - Modified notification and code regarding simulator use to include client-side `NoiseLearnerV3`.
+ - Modified job retrieval instructions and example code to make more sense.
+ - Modified `loss_func_estimator` parameters to avoid potential unexpected behavior caused by `experiment_result` being a mutable type.
+ - Updated Exercise 4a to include `resilience_level` explicitly.
+ - Updated exercises using PEC to also run noise learning explicitly.  See [migration guide](https://quantum.cloud.ibm.com/docs/en/guides/migrate-to-client-side-primitives#perform-explicit-noise-learning-for-pea-and-pec).
 
 ### Lab 4c
 
