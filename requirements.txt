@@ -15,6 +15,7 @@ qiskit-addon-utils
 qiskit-aer
 qiskit-ibm-catalog
 qiskit-ibm-runtime>=0.52.1
+qiskit-noise-learning>=0.2.0
 seaborn
 sympy
 
