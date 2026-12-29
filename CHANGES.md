@@ -56,6 +56,8 @@ For all events:
 
 ### Lab 4c
 
+ - Removed `sci_solver = solve_sci_batch` since this overwrites the definition from the previous code cell.
+
 
 
 ## QGSS 2025
