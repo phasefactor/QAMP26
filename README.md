@@ -17,12 +17,12 @@ The goal of this project is to make the notebooks from prior IBM Quantum events 
 
 The original authors' content will be maintained as much as possible.  Fixing typos and obvious errors is inside the scope of the project, but the primary focus is on updating code and code-related text to match the target version's API.  Editorial changes to the exposition style and pedagogical approach of the notebooks are *not* part of the project.  Time- or event-specific content that might be confusing if the notebooks are used as materials in a class will be adapted while preserving as much of the original material as possible. 
 
-The target versions for software used in this project are listed below.  The Qiskit and IBM Quantum Compute client target versions were chosen because they were the current versions at the start of the project.  Python 3.14 was selected instead of 3.15 because several dependencies of `ffsim` do not support 3.15 at this time. 
+The target versions for software used in this project are listed below.  The Qiskit version was chosen because it was the current version at the start of the project. The IBM Quantum Compute client version was originally 0.52, but was raised to 0.53 for its additional client-side noise learning features.  Python 3.14 was selected instead of 3.15 because several dependencies of `ffsim` do not support 3.15 at this time. 
 
 | Name                       | Version |
 | :------------------------- | ------: |
 | Qiskit                     |  2.6.2  |
-| IBM Quantum Compute client |  0.52.1 |
+| IBM Quantum Compute client |  0.53   |
 | Python                     |  3.14   |
 
 
